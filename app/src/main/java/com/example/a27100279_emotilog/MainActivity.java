@@ -1,5 +1,6 @@
 package com.example.a27100279_emotilog;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -17,7 +18,7 @@ import java.util.Locale;
 
 public class MainActivity extends AppCompatActivity
 {
-    private Button happy_button, sad_button, excited_button;
+    private Button happy_button, sad_button, excited_button, summary_button;
     private LogsDatabase repository;
 
     @Override
@@ -31,10 +32,11 @@ public class MainActivity extends AppCompatActivity
             return insets;
         });
 
-        repository = new LogsDatabase();
+        repository = LogsDatabase.getInstance();;
         happy_button = findViewById(R.id.happy_button);
         sad_button = findViewById(R.id.sad_button);
         excited_button = findViewById(R.id.excited_button);
+        summary_button = findViewById(R.id.summary_button);
 
         happy_button.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -54,6 +56,16 @@ public class MainActivity extends AppCompatActivity
             @Override
             public void onClick(View v) {
                 logEmotion("Excited");
+            }
+        });
+
+        summary_button.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v)
+            {
+                //this is the code for moving into the summary layout
+                Intent intent = new Intent(MainActivity.this, SummaryActivity.class);
+                startActivity(intent);
             }
         });
 

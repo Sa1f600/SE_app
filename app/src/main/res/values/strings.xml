@@ -1,7 +1,8 @@
 <resources>
     <string name="app_name">27100279-EmotiLog</string>
     <string name="display_text">HELLO! HOW ARE YOU FEELING TODAY?</string>
-    <string name="happy_button">"HAPPY"</string>
+    <string name="happy_button">"Happy"</string>
     <string name="sad_button">"Sad"</string>
     <string name="excited_button">"Excited"</string>
+    <string name="summary_button">Summary</string>
 </resources>
