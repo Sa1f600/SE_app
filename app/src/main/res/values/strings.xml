@@ -5,4 +5,5 @@
     <string name="sad_button">"Sad"</string>
     <string name="excited_button">"Excited"</string>
     <string name="summary_button">Summary</string>
+    <string name="return_button">Return</string>
 </resources>
